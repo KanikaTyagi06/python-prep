@@ -1,4 +1,4 @@
- # Python Prep 🐍
+# Python Prep 🐍
 
 This repository is a collection of my Python practice files. It contains small scripts I wrote while learning and practicing different Python concepts.
 
@@ -9,17 +9,17 @@ This repo includes Python practice programs ranging from basic to intermediate l
 ## 🚀 How to Run
 
 1. Clone the repository:
-   ```bash
+```bash
    git clone https://github.com/KanikaTyagi06/python-prep.git
-   ```
+```
 2. Navigate into the folder:
-   ```bash
+```bash
    cd python-prep
-   ```
+```
 3. Run any file:
-   ```bash
+```bash
    python filename.py
-   ```
+```
 
 ## 🛠️ Requirements
 
